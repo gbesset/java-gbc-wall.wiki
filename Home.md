@@ -16,6 +16,9 @@ Some informations about the versions and the evolution of the project..
 * /api/wall/search/comment/{comment}
 * /api/wall/search/author/{author}
 ### Admin
-* 
+* /admin/add
+* /admin/update/item/{id}
+*.....todo
+
 ## Release
 * [v0.1](v0.1)
