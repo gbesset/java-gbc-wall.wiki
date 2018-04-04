@@ -3,8 +3,12 @@
 Some informations about the versions and the evolution of the project..
 
 ## API
+### Welcome
+/         => gbcreation - wall backend - Welcome
+TODO?
+
 ### Home
-* /home    Welcome page 
+* /home   => Welcome page 
 ### Wall
 * /api/wall/count
 * /api/wall/{id}
