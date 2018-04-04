@@ -20,9 +20,9 @@ TODO?
 * /api/wall/search/comment/{comment}
 * /api/wall/search/author/{author}
 ### Admin
-* /admin/add
-* /admin/update/item/{id}
-*.....todo
+* /api/admin/item/add
+* /api/admin/item/update/{id}
+* /api/admin/item/delete/{id}
 
 ## Release
 * [v0.1](v0.1)
