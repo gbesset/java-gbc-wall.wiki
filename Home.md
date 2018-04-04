@@ -1,7 +1,8 @@
-Welcome to the java-gbc-wall wiki!
+# Java-gbc-wall
 
+Some informations about the versions and the evolution of the project..
 
-# API
+## API
 
-# Release
+## Release
 * [v0.1](v0.1)
