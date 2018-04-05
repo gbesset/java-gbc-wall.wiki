@@ -26,6 +26,10 @@ TODO?
 * /api/admin/item/add
 * /api/admin/item/update/{id}
 * /api/admin/item/delete/{id}
+### Actuator
+* /health
+* /info
+
 
 ## Release
 * [v0.1](v0.1)
