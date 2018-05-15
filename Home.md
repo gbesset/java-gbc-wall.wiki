@@ -18,6 +18,7 @@ TODO?
 * /api/wall/comments
 * /api/wall/comment/{id}
 * /api/wall/comments/item/{id}           (commentaires de l'item qui a id)
+* /api/wall/item/{itemId}/comment/add
 * /api/wall/search/title/{title}
 * /api/wall/search/description/{description}
 * /api/wall/search/comment/{comment}
