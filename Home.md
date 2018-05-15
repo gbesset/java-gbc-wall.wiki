@@ -22,10 +22,13 @@ TODO?
 * /api/wall/search/description/{description}
 * /api/wall/search/comment/{comment}
 * /api/wall/search/author/{author}
-### Admin
+### Admin (en cours v0.2)
 * /api/admin/item/add
-* /api/admin/item/update/{id}
+* /api/admin/item/update
 * /api/admin/item/delete/{id}
+* /item/{itemId}/comment/add
+* /comment/update
+* /comment/delete/{id}
 ### Actuator
 * /health
 * /info
@@ -33,3 +36,4 @@ TODO?
 
 ## Release
 * [v0.1](v0.1)
+* [v0.2](v0.2)
