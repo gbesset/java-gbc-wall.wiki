@@ -23,6 +23,7 @@ TODO?
 * /api/wall/search/description/{description}
 * /api/wall/search/comment/{comment}
 * /api/wall/search/author/{author}
+* /search/item/comment/{id}             (recupere l'item a partir du comment)
 ### Admin (en cours v0.2)
 * /api/admin/item/add
 * /api/admin/item/update
