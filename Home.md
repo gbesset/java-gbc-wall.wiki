@@ -11,8 +11,10 @@ TODO?
 * /home   => Welcome page 
 ### Wall
 **Comptage**
+
 * /api/wall/count
 **Recuperation item ou comment**
+
 * /api/wall/item/{id}
 * /api/wall/items
 * /api/wall/pictures
@@ -20,7 +22,9 @@ TODO?
 * /api/wall/comments
 * /api/wall/comment/{id}
 * /api/wall/comments/item/{id}           (commentaires de l'item qui a id)
+
 **Recherche item ou comment**
+
 * /api/wall/search/item/title/{title}
 * /api/wall/search/item/description/{description}
 * /api/wall/search/item/comment/{comment}
@@ -28,7 +32,9 @@ TODO?
 * /api/wall/search/comment/comment/{comment}
 * /api/wall/search/comment/author/{author}
 (* /search/item/comment/{id}             (recupere l'item a partir du comment) not yet)
+
 **Ajout comment**
+
 * /api/wall/item/{itemId}/comment/add
 
 ### Admin (en cours v0.2)
