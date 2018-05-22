@@ -13,6 +13,7 @@ TODO?
 **Comptage**
 
 * /api/wall/count
+
 **Recuperation item ou comment**
 
 * /api/wall/item/{id}
