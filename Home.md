@@ -11,6 +11,7 @@ TODO?
 * /home   => Welcome page 
 ### Wall
 * /api/wall/count
+
 * /api/wall/item/{id}
 * /api/wall/items
 * /api/wall/pictures
@@ -18,12 +19,17 @@ TODO?
 * /api/wall/comments
 * /api/wall/comment/{id}
 * /api/wall/comments/item/{id}           (commentaires de l'item qui a id)
+
 * /api/wall/item/{itemId}/comment/add
-* /api/wall/search/title/{title}
-* /api/wall/search/description/{description}
-* /api/wall/search/comment/{comment}
-* /api/wall/search/author/{author}
-* /search/item/comment/{id}             (recupere l'item a partir du comment)
+
+* /api/wall/search/item/title/{title}
+* /api/wall/search/item/description/{description}
+* /api/wall/search/item/comment/{comment}
+* /api/wall/search/item/author/{author}
+* /api/wall/search/comment/comment/{comment}
+* /api/wall/search/comment/author/{author}
+(* /search/item/comment/{id}             (recupere l'item a partir du comment) not yet)
+
 ### Admin (en cours v0.2)
 * /api/admin/item/add
 * /api/admin/item/update
