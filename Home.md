@@ -9,6 +9,8 @@ TODO?
 
 ### Home
 * /home   => Welcome page 
+* /home/carousel   => images a afficher dans le carousel + path
+
 ### Wall
 **Comptage**
 
@@ -45,11 +47,12 @@ TODO?
 * /item/{itemId}/comment/add
 * /comment/update
 * /comment/delete/{id}
+
 ### Actuator
 * /health
 * /info
 
 
 ## Release
-* [v0.1](v0.1)
 * [v0.2](v0.2)
+* [v0.1](v0.1)
