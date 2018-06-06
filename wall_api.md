@@ -52,3 +52,6 @@ TODO?
 ### Actuator
 * /health
 * /info
+
+
+[Home](home)
