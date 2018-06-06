@@ -40,13 +40,19 @@ TODO?
 
 * /api/wall/item/{itemId}/comment/add
 
-### Admin (en cours v0.2)
+### Admin 
 * /api/admin/item/add
 * /api/admin/item/update
 * /api/admin/item/delete/{id}
-* /item/{itemId}/comment/add
-* /comment/update
-* /comment/delete/{id}
+* /api/admin/item/{itemId}/comment/add
+* /api/admin/comment/update
+* /api/admin/comment/delete/{id}
+
+## Gestion resources
+* /api/resources/post
+* /api/resources/delete?id={id}
+* /api/resources/rotate?id={id}&angle={left|right}
+* /api/resources/get/{path}?fileName={fileName}
 
 ### Actuator
 * /health
@@ -54,5 +60,6 @@ TODO?
 
 
 ## Release
+* [v0.3](v0.3)
 * [v0.2](v0.2)
 * [v0.1](v0.1)
